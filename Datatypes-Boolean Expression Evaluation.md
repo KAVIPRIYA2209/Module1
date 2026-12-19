@@ -15,7 +15,19 @@ To write a Python program that evaluates and prints the results of boolean and a
 8. Print the value of `d` with the label "d:".
 
 ## 💻 Program
-Add Code here
+a = 0 == True
+b = False == False
+c = True + True
+d = False + 9
+print("a is", a)
+print("b is", b)
+print("c:", c)
+print("d:", d)
 
 ## Output
+a is False
+b is True
+c: 2
+d: 9
 ## Result
+In Python, bool is a subclass of int where False equals 0 and True equals 1. As a result, 0 == True evaluates to False, False == False evaluates to True, True + True evaluates to 2 (1 + 1), and False + 9 evaluates to 9 (0 + 9).
