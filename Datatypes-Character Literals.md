@@ -9,6 +9,10 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 
 ## 🧾 Program
 
+print('T')
+print('a')
 ## Output
-
+T
+a
 ## Result
+The Python program prints the single-character literals 'T' and 'a' on separate lines using print(). In Python, there is no separate char datatype—single characters are represented as strings (str) of length 1.
